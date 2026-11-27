@@ -129,10 +129,10 @@ h3{font-size:15px;font-weight:800;margin:14px 0 8px}
 <div id="sh"><div class="sheet" id="sheet"></div></div>
 <div id="ts"></div>
 <div id="ob" class="ob" hidden></div>
-<script>window.PSET={'vw-golf-7':{b:'vw-golf-7.webp',m:'vw-golf-7_m.png'},'vw-golf-7-variant':{b:'vw-golf-7-variant.webp',m:'vw-golf-7-variant_m.png'},'vw-polo-aw-fl':{b:'vw-polo-aw-fl.webp',m:'vw-polo-aw-fl_m.png'},'vw-amarok-1':{b:'vw-amarok-1.webp',m:'vw-amarok-1_m.png'},'vw-arteon':{b:'vw-arteon.webp',m:'vw-arteon_m.png'},'vw-bora':{b:'vw-bora.webp',m:'vw-bora_m.png'},'vw-caddy-4':{b:'vw-caddy-4.webp',m:'vw-caddy-4_m.png'},'vw-caddy-4-cargo':{b:'vw-caddy-4-cargo.webp',m:'vw-caddy-4-cargo_m.png'},'vw-caddy-3':{b:'vw-caddy-3.webp',m:'vw-caddy-3_m.png'},'vw-caddy-5-cargo':{b:'vw-caddy-5-cargo.webp',m:'vw-caddy-5-cargo_m.png'},'vw-polo-4':{b:'vw-polo-4.webp',m:'vw-polo-4_m.png'},'vw-polo-6r':{b:'vw-polo-6r.webp',m:'vw-polo-6r_m.png'},'vw-tiguan-allspace':{b:'vw-tiguan-allspace.webp',m:'vw-tiguan-allspace_m.png'},'vw-tiguan-3':{b:'vw-tiguan-3.webp',m:'vw-tiguan-3_m.png'}};</script>
+<script>window.PSET={'vw-golf-7':{b:'vw-golf-7.webp',m:'vw-golf-7_m.png'},'vw-golf-7-gti':{b:'vw-golf-7-gti.webp',m:'vw-golf-7-gti_m.png'},'vw-golf-8-gti':{b:'vw-golf-8-gti.webp',m:'vw-golf-8-gti_m.png'},'vw-golf-7-r':{b:'vw-golf-7-r.webp',m:'vw-golf-7-r_m.png'},'vw-golf-6-r':{b:'vw-golf-6-r.webp',m:'vw-golf-6-r_m.png'},'vw-golf-sportsvan':{b:'vw-golf-sportsvan.webp',m:'vw-golf-sportsvan_m.png'},'vw-golf-plus':{b:'vw-golf-plus.webp',m:'vw-golf-plus_m.png'},'vw-golf-5':{b:'vw-golf-5.webp',m:'vw-golf-5_m.png'},'vw-golf-4':{b:'vw-golf-4.webp',m:'vw-golf-4_m.png'},'vw-tayron':{b:'vw-tayron.webp',m:'vw-tayron_m.png'},'vw-taigo':{b:'vw-taigo.webp',m:'vw-taigo_m.png'},'vw-t-roc-2':{b:'vw-t-roc-2.webp',m:'vw-t-roc-2_m.png'},'vw-touareg-1':{b:'vw-touareg-1.webp',m:'vw-touareg-1_m.png'},'vw-touareg-2':{b:'vw-touareg-2.webp',m:'vw-touareg-2_m.png'},'vw-touareg-3':{b:'vw-touareg-3.webp',m:'vw-touareg-3_m.png'},'vw-e-up':{b:'vw-e-up.webp',m:'vw-e-up_m.png'},'vw-golf-8':{b:'vw-golf-8.webp',m:'vw-golf-8_m.png'},'vw-golf-8-variant':{b:'vw-golf-8-variant.webp',m:'vw-golf-8-variant_m.png'},'vw-golf-6':{b:'vw-golf-6.webp',m:'vw-golf-6_m.png'},'vw-golf-7-variant':{b:'vw-golf-7-variant.webp',m:'vw-golf-7-variant_m.png'},'vw-polo-aw-fl':{b:'vw-polo-aw-fl.webp',m:'vw-polo-aw-fl_m.png'},'vw-amarok-1':{b:'vw-amarok-1.webp',m:'vw-amarok-1_m.png'},'vw-arteon':{b:'vw-arteon.webp',m:'vw-arteon_m.png'},'vw-bora':{b:'vw-bora.webp',m:'vw-bora_m.png'},'vw-caddy-4':{b:'vw-caddy-4.webp',m:'vw-caddy-4_m.png'},'vw-caddy-4-cargo':{b:'vw-caddy-4-cargo.webp',m:'vw-caddy-4-cargo_m.png'},'vw-caddy-3':{b:'vw-caddy-3.webp',m:'vw-caddy-3_m.png'},'vw-caddy-5-cargo':{b:'vw-caddy-5-cargo.webp',m:'vw-caddy-5-cargo_m.png'},'vw-polo-4':{b:'vw-polo-4.webp',m:'vw-polo-4_m.png'},'vw-polo-6r':{b:'vw-polo-6r.webp',m:'vw-polo-6r_m.png'},'vw-tiguan-allspace':{b:'vw-tiguan-allspace.webp',m:'vw-tiguan-allspace_m.png'},'vw-tiguan-3':{b:'vw-tiguan-3.webp',m:'vw-tiguan-3_m.png'}};</script>
 <script>
 {
-const VERSION='0.12.2';
+const VERSION='0.13.3';
 const KEY='ohnetitel.autohandel.v1';
 /* ---------- Helfer ---------- */
 const $=s=>document.querySelector(s);
@@ -158,7 +158,7 @@ const REAL=[
  ['vw-polo-6r','VW','Polo','6R/6C',2009,2017,'Kleinwagen',15500,[['1.2',60,'Benzin'],['1.2 TSI',90,'Benzin'],['1.2 TSI',105,'Benzin'],['1.6 TDI',90,'Diesel']]],
  ['vw-polo-aw','VW','Polo','VI (AW)',2017,2021,'Kleinwagen',17000,[['1.0 MPI',65,'Benzin'],['1.0 MPI',80,'Benzin'],['1.0 TSI',95,'Benzin'],['1.0 TSI',115,'Benzin'],['1.6 TDI',80,'Diesel'],['1.6 TDI',95,'Diesel'],['GTI 2.0 TSI',200,'Benzin']]],
  ['vw-polo-aw-fl','VW','Polo','VI (AW) Facelift',2021,2024,'Kleinwagen',19500,[['1.0 MPI',80,'Benzin'],['1.0 TSI',95,'Benzin'],['1.0 TSI',110,'Benzin'],['GTI 2.0 TSI',207,'Benzin']]],
- ['vw-golf-7','VW','Golf','VII (5G)',2012,2020,'Kompakt',25000,[['1.2 TSI',105,'Benzin'],['1.4 TSI',125,'Benzin'],['1.4 TSI',150,'Benzin'],['2.0 TDI',150,'Diesel'],['2.0 TSI GTI',230,'Benzin']]],
+ ['vw-golf-7','VW','Golf','VII (5G)',2012,2020,'Kompakt',25000,[['1.2 TSI',105,'Benzin'],['1.4 TSI',125,'Benzin'],['1.4 TSI',150,'Benzin'],['2.0 TDI',150,'Diesel'],['GTI 2.0 TSI',220,'Benzin',2013,2016],['GTI Performance 2.0 TSI',230,'Benzin',2013,2016],['GTI 2.0 TSI',230,'Benzin',2017,2018],['GTI Performance 2.0 TSI',245,'Benzin',2017],['GTI TCR 2.0 TSI',290,'Benzin',2019],['R 2.0 TSI 4MOTION',300,'Benzin',2014,2016],['R 2.0 TSI 4MOTION',310,'Benzin',2017]]],
  ['vw-polo-4','VW','Polo','IV (9N)',2001,2009,'Kleinwagen',12500,[['1.2',55,'Benzin'],['1.2',64,'Benzin'],['1.4',75,'Benzin'],['1.4 16V',100,'Benzin'],['1.4 TDI',80,'Diesel'],['1.9 TDI',100,'Diesel'],['GTI 1.8 T',150,'Benzin',2006]]],
  ['vw-bora','VW','Bora','1J',1998,2005,'Limousine',19000,[['1.6',100,'Benzin'],['2.0',115,'Benzin'],['1.8 T',150,'Benzin'],['V5 2.3',150,'Benzin'],['1.9 TDI',90,'Diesel'],['1.9 TDI',101,'Diesel'],['1.9 TDI',130,'Diesel']]],
  ['vw-arteon','VW','Arteon','3H',2017,2024,'Limousine',42000,[['1.5 TSI',150,'Benzin'],['2.0 TSI',190,'Benzin'],['2.0 TSI 4Motion',280,'Benzin'],['2.0 TDI',150,'Diesel'],['2.0 TDI',200,'Diesel',2020],['R 2.0 TSI',320,'Benzin',2020]]],
@@ -170,13 +170,25 @@ const REAL=[
  ['vw-caddy-4-cargo','VW','Caddy Kastenwagen','IV (SA)',2015,2020,'Van',20000,[['1.0 TSI',102,'Benzin'],['2.0 TDI',75,'Diesel'],['2.0 TDI',102,'Diesel'],['2.0 TDI',122,'Diesel']]],
  ['vw-caddy-5-cargo','VW','Caddy Cargo','V (SB)',2020,2024,'Van',24000,[['1.5 TSI',114,'Benzin'],['2.0 TDI',75,'Diesel'],['2.0 TDI',102,'Diesel'],['2.0 TDI',122,'Diesel']]],
  ['vw-golf-7-variant','VW','Golf Variant','VII (BA5)',2013,2020,'Kombi',26500,[['1.2 TSI',105,'Benzin',2013,2017],['1.4 TSI',125,'Benzin',2013,2018],['1.4 TSI',150,'Benzin',2013,2017],['1.0 TSI',110,'Benzin',2017],['1.5 TSI',130,'Benzin',2017],['1.5 TSI',150,'Benzin',2017],['1.6 TDI',110,'Diesel',2014,2017],['1.6 TDI',115,'Diesel',2017],['2.0 TDI',150,'Diesel']]],
- ['vw-golf-8','VW','Golf','VIII (CD)',2020,2024,'Kompakt',30000,[['1.0 eTSI',110,'Hybrid'],['1.5 TSI',130,'Benzin'],['1.5 eTSI',150,'Hybrid'],['2.0 TDI',115,'Diesel'],['2.0 TDI',150,'Diesel']]],
+ ['vw-golf-8','VW','Golf','VIII (CD)',2020,2025,'Kompakt',30000,[['1.0 eTSI',110,'Hybrid',2020,2024],['1.5 TSI',130,'Benzin',2020,2024],['1.5 TSI',116,'Benzin',2024],['1.5 eTSI',150,'Hybrid'],['2.0 TDI',115,'Diesel',2020,2024],['2.0 TDI',116,'Diesel',2024],['2.0 TDI',150,'Diesel'],['GTI 2.0 TSI',245,'Benzin',2020,2024],['GTI 2.0 TSI',265,'Benzin',2024],['GTI Clubsport 2.0 TSI',300,'Benzin',2021],['R 2.0 TSI 4MOTION',320,'Benzin',2021,2024],['R 2.0 TSI 4MOTION',333,'Benzin',2024]]],
+ ['vw-golf-8-variant','VW','Golf Variant','VIII (CD)',2020,2025,'Kombi',31500,[['1.0 eTSI',110,'Hybrid',2020,2024],['1.5 TSI',130,'Benzin',2020,2024],['1.5 TSI',116,'Benzin',2024],['1.5 eTSI',150,'Hybrid'],['2.0 TDI',115,'Diesel',2020,2024],['2.0 TDI',116,'Diesel',2024],['2.0 TDI',150,'Diesel'],['Alltrack 2.0 TDI 4MOTION',200,'Diesel',2020,2024]]],
  ['vw-passat-b8','VW','Passat Variant','B8',2015,2023,'Kombi',36000,[['1.4 TSI',150,'Benzin'],['2.0 TDI',150,'Diesel'],['2.0 TDI',190,'Diesel'],['2.0 BiTDI',240,'Diesel']]],
  ['vw-tiguan-2','VW','Tiguan','AD1',2016,2023,'SUV',32000,[['1.5 TSI',150,'Benzin'],['2.0 TDI',150,'Diesel'],['2.0 TDI',190,'Diesel'],['2.0 TSI',190,'Benzin']]],
  ['vw-touran-2','VW','Touran','5T',2015,2024,'Van',28000,[['1.5 TSI',150,'Benzin'],['2.0 TDI',150,'Diesel'],['1.6 TDI',115,'Diesel']]],
  ['vw-t6','VW','Multivan','T6',2015,2021,'Van',42000,[['2.0 TDI',150,'Diesel'],['2.0 TDI',204,'Diesel']]],
  ['vw-id3','VW','ID.3','E1',2020,2024,'Elektro',36000,[['Pro',150,'Elektro'],['Pro Performance',204,'Elektro']]],
  ['vw-egolf','VW','e-Golf','VII',2017,2020,'Elektro',36000,[['35,8 kWh',136,'Elektro']]],
+ ['vw-e-up','VW','e-up!','AA',2013,2023,'Elektro',26000,[['18,7 kWh',82,'Elektro',2013,2019],['32,3 kWh',83,'Elektro',2019]]],
+ ['vw-golf-4','VW','Golf','IV (1J)',1997,2003,'Kompakt',17500,[['1.4 16V',75,'Benzin'],['1.6',100,'Benzin'],['1.8 T',150,'Benzin'],['V5 2.3',150,'Benzin'],['1.9 TDI',90,'Diesel'],['1.9 TDI',110,'Diesel'],['1.9 TDI',130,'Diesel',2000],['GTI 1.8 T',180,'Benzin',2001],['R32 3.2 V6',241,'Benzin',2002]]],
+ ['vw-golf-5','VW','Golf','V (1K)',2003,2008,'Kompakt',19500,[['1.4',80,'Benzin'],['1.6 FSI',115,'Benzin'],['1.4 TSI',140,'Benzin',2006],['1.4 TSI',170,'Benzin',2006],['1.9 TDI',105,'Diesel'],['2.0 TDI',140,'Diesel'],['GTI 2.0 TFSI',200,'Benzin',2004],['R32 3.2 V6',250,'Benzin',2005]]],
+ ['vw-golf-plus','VW','Golf Plus','VI (1KP)',2009,2014,'Van',21000,[['1.4',80,'Benzin'],['1.2 TSI',105,'Benzin',2010],['1.4 TSI',122,'Benzin'],['1.6 TDI',90,'Diesel'],['1.6 TDI',105,'Diesel'],['2.0 TDI',110,'Diesel',2010],['2.0 TDI',140,'Diesel']]],
+ ['vw-golf-sportsvan','VW','Golf Sportsvan','AM',2014,2020,'Van',25500,[['1.2 TSI',110,'Benzin',2014,2017],['1.4 TSI',125,'Benzin',2014,2018],['1.0 TSI',110,'Benzin',2017],['1.5 TSI',130,'Benzin',2018],['1.6 TDI',110,'Diesel',2014,2017],['1.6 TDI',115,'Diesel',2017],['2.0 TDI',150,'Diesel']]],
+ ['vw-taigo','VW','Taigo','CS',2021,2025,'SUV',25500,[['1.0 TSI',95,'Benzin'],['1.0 TSI',110,'Benzin'],['1.5 TSI',150,'Benzin']]],
+ ['vw-t-roc-2','VW','T-Roc','II',2025,2026,'SUV',33000,[['1.5 eTSI',116,'Hybrid'],['1.5 eTSI',150,'Hybrid']]],
+ ['vw-tayron','VW','Tayron','(CT2)',2024,2025,'SUV',45000,[['1.5 eTSI',150,'Hybrid'],['1.5 eHybrid',204,'Hybrid'],['1.5 eHybrid',272,'Hybrid'],['2.0 TDI',150,'Diesel'],['2.0 TDI 4MOTION',193,'Diesel'],['2.0 TSI 4MOTION',204,'Benzin'],['2.0 TSI 4MOTION',265,'Benzin']]],
+ ['vw-touareg-1','VW','Touareg','I (7L)',2002,2010,'SUV',48000,[['3.2 V6',220,'Benzin',2002,2006],['3.6 V6 FSI',280,'Benzin',2006],['4.2 V8',310,'Benzin',2002,2006],['2.5 TDI',174,'Diesel'],['3.0 V6 TDI',225,'Diesel',2004],['5.0 V10 TDI',313,'Diesel',2002,2009]]],
+ ['vw-touareg-2','VW','Touareg','II (7P)',2010,2018,'SUV',55000,[['3.0 V6 TDI',204,'Diesel'],['3.0 V6 TDI',245,'Diesel'],['3.0 V6 TDI',262,'Diesel',2014],['3.6 V6 FSI',280,'Benzin',2010,2014],['3.0 V6 TSI Hybrid',380,'Hybrid',2010,2014],['4.2 V8 TDI',340,'Diesel']]],
+ ['vw-touareg-3','VW','Touareg','III (CR)',2018,2025,'SUV',68000,[['3.0 V6 TDI',231,'Diesel'],['3.0 V6 TDI',286,'Diesel'],['3.0 V6 TSI',340,'Benzin'],['3.0 V6 eHybrid',381,'Hybrid',2020],['R 3.0 eHybrid',462,'Hybrid',2020],['4.0 V8 TDI',421,'Diesel',2019,2023]]],
  ['audi-a3-8v','Audi','A3 Sportback','8V',2012,2020,'Kompakt',27000,[['1.4 TFSI',125,'Benzin'],['1.4 TFSI',150,'Benzin'],['2.0 TDI',150,'Diesel'],['S3 2.0 TFSI',310,'Benzin']]],
  ['audi-a4-b9','Audi','A4 Avant','B9',2015,2024,'Kombi',38000,[['2.0 TDI',150,'Diesel'],['2.0 TDI',190,'Diesel'],['2.0 TFSI',190,'Benzin'],['2.0 TFSI',252,'Benzin']]],
  ['audi-tt-8s','Audi','TT Coupé','8S',2014,2023,'Sport',38000,[['2.0 TFSI',230,'Benzin'],['TTS 2.0 TFSI',310,'Benzin']]],
@@ -202,7 +214,7 @@ const REAL=[
  ['mazda-mx5-nd','Mazda','MX-5','ND',2015,2024,'Sport',26000,[['1.5 Skyactiv-G',131,'Benzin'],['2.0 Skyactiv-G',160,'Benzin'],['2.0 Skyactiv-G',184,'Benzin']]],
  ['porsche-911-991','Porsche','911 Carrera','991',2011,2019,'Sport',95000,[['Carrera 3.4',350,'Benzin'],['Carrera S 3.8',400,'Benzin'],['Carrera 3.0 (991.2)',370,'Benzin'],['Carrera S 3.0 (991.2)',420,'Benzin']]],
  ['vw-up','VW','up!','AA',2011,2023,'Kleinwagen',10500,[['1.0',60,'Benzin'],['1.0',75,'Benzin'],['1.0 TSI',90,'Benzin'],['GTI 1.0 TSI',115,'Benzin',2018],['e-up!',82,'Elektro',2013]]],
- ['vw-golf-6','VW','Golf','VI (5K)',2008,2012,'Kompakt',21000,[['1.4',80,'Benzin'],['1.4 TSI',122,'Benzin'],['1.4 TSI',160,'Benzin'],['1.6 TDI',105,'Diesel'],['2.0 TDI',140,'Diesel'],['GTI 2.0 TSI',210,'Benzin']]],
+ ['vw-golf-6','VW','Golf','VI (5K)',2008,2012,'Kompakt',21000,[['1.4',80,'Benzin'],['1.4 TSI',122,'Benzin'],['1.4 TSI',160,'Benzin'],['1.6 TDI',105,'Diesel'],['2.0 TDI',140,'Diesel'],['GTI 2.0 TSI',210,'Benzin'],['R 2.0 TSI 4MOTION',270,'Benzin',2010]]],
  ['vw-troc','VW','T-Roc','A1',2017,2024,'SUV',23000,[['1.0 TSI',115,'Benzin'],['1.5 TSI',150,'Benzin'],['2.0 TDI',150,'Diesel'],['R 2.0 TSI',300,'Benzin']]],
  ['audi-a6-c7','Audi','A6 Avant','C7',2011,2018,'Kombi',45000,[['2.0 TDI',190,'Diesel'],['3.0 TDI',218,'Diesel'],['3.0 TDI',272,'Diesel'],['2.0 TFSI',252,'Benzin']]],
  ['audi-q5-fy','Audi','Q5','FY',2017,2024,'SUV',46000,[['2.0 TDI',163,'Diesel'],['2.0 TDI',190,'Diesel'],['2.0 TFSI',252,'Benzin'],['SQ5 3.0 TFSI',354,'Benzin']]],
@@ -225,7 +237,16 @@ const REAL=[
 const T=(n,f,ft,y0,y1)=>[n,f,ft||[],y0||0,y1||9999];
 const VWOLD=[T('Trendline',1),T('Comfortline',1.05,['Tempomat','Sitzheizung']),T('Highline',1.11,['Navigationssystem','LED-Scheinwerfer','Sitzheizung'])];
 const TRIMS={
- 'vw-polo-6r':VWOLD,'vw-golf-6':VWOLD,'vw-golf-7':VWOLD,'vw-passat-b8':VWOLD.concat([T('Elegance',1.12,['Navigationssystem','LED-Scheinwerfer','Lederausstattung'],2019)]),'vw-touran-2':VWOLD,'vw-t6':VWOLD,
+ 'vw-golf-4':[T('Basis',.97),T('Trendline',1),T('Comfortline',1.05,['Sitzheizung']),T('Highline',1.09,['Lederausstattung'])],
+ 'vw-golf-5':[T('Trendline',1),T('Comfortline',1.05,['Tempomat']),T('Sportline',1.08,['Sitzheizung']),T('Highline',1.1,['Lederausstattung','Sitzheizung'])],
+ 'vw-golf-plus':VWOLD,'vw-golf-sportsvan':VWOLD.concat([T('IQ.DRIVE',1.1,['Navigationssystem','Tempomat'],2019)]),'vw-e-up':[T('e-up!',1),T('Edition',1.05,['Sitzheizung'],2020),T('Style',1.07,['Sitzheizung','Tempomat'],2020)],
+ 'vw-taigo':[T('Taigo',1),T('Life',1.04,['Tempomat']),T('Style',1.08,['LED-Scheinwerfer']),T('R-Line',1.1,['LED-Scheinwerfer'])],
+ 'vw-t-roc-2':[T('T-Roc',1),T('Life',1.04),T('Style',1.08,['LED-Scheinwerfer']),T('R-Line',1.1,['LED-Scheinwerfer'])],
+ 'vw-tayron':[T('Tayron',1),T('Life',1.04),T('Elegance',1.09,['LED-Scheinwerfer','Navigationssystem']),T('R-Line',1.11,['LED-Scheinwerfer','Navigationssystem'])],
+ 'vw-touareg-1':[T('Touareg',1,['Sitzheizung']),T('Individual',1.1,['Lederausstattung','Navigationssystem','Sitzheizung'])],
+ 'vw-touareg-2':[T('Touareg',1,['Navigationssystem','Sitzheizung']),T('Terrain Tech',1.06,['Navigationssystem']),T('Exclusive',1.1,['Lederausstattung','Navigationssystem','Sitzheizung'])],
+ 'vw-touareg-3':[T('Touareg',1,['Navigationssystem','LED-Scheinwerfer']),T('Elegance',1.06,['Lederausstattung','Navigationssystem','LED-Scheinwerfer']),T('R-Line',1.09,['Lederausstattung','Navigationssystem','LED-Scheinwerfer'])],
+  'vw-polo-6r':VWOLD,'vw-golf-6':VWOLD,'vw-golf-7':VWOLD,'vw-passat-b8':VWOLD.concat([T('Elegance',1.12,['Navigationssystem','LED-Scheinwerfer','Lederausstattung'],2019)]),'vw-touran-2':VWOLD,'vw-t6':VWOLD,
  'vw-tiguan-2':VWOLD.concat([T('R-Line',1.14,['LED-Scheinwerfer','Navigationssystem'])]),
  'vw-polo-aw':[T('Trendline',1),T('Comfortline',1.05,['Tempomat']),T('Highline',1.1,['LED-Scheinwerfer']),T('Beats',1.08,[],2018)],
  'vw-polo-4':[T('Basis',.97),T('Trendline',1),T('Comfortline',1.05,['Sitzheizung']),T('Highline',1.09,['Tempomat'])],
@@ -237,6 +258,7 @@ const TRIMS={
  'vw-caddy-3':[T('Startline',.97),T('Trendline',1),T('Comfortline',1.05)],
  'vw-caddy-4':[T('Trendline',1),T('Comfortline',1.05),T('Highline',1.09),T('Alltrack',1.1)],
  'vw-polo-aw-fl':[T('Polo',1),T('Life',1.04,['Tempomat']),T('Style',1.1,['LED-Scheinwerfer']),T('R-Line',1.12,['LED-Scheinwerfer'])],'vw-golf-7-variant':VWOLD,
+ 'vw-golf-8-variant':[T('Golf',1),T('Life',1.05,['Tempomat']),T('Style',1.11,['LED-Scheinwerfer','Navigationssystem']),T('R-Line',1.13,['LED-Scheinwerfer','Navigationssystem'])],
  'vw-golf-8':[T('Golf',1),T('Life',1.05,['Tempomat']),T('Style',1.11,['LED-Scheinwerfer','Navigationssystem']),T('R-Line',1.13,['LED-Scheinwerfer','Navigationssystem'])],
  'vw-up':[T('take up!',.96),T('move up!',1),T('high up!',1.06,['Sitzheizung'])],
  'vw-troc':[T('T-Roc',1),T('Style',1.07,['LED-Scheinwerfer']),T('Sport',1.07,['Assistenzpaket']),T('R-Line',1.12,['LED-Scheinwerfer'])],
@@ -405,9 +427,9 @@ const HOT={stolen:'gestohlen',fake:'Fake (gefälschte Papiere)',sting:'Polizei-L
 
 
 /* ---------- Fahrzeugdaten für Fuhrpark (Richtwerte): Leergewicht kg, Anhängelast gebremst kg, Verbrauch l bzw. kWh/100 km ---------- */
-const MX={'vw-polo-4':[1050,1000,6],'vw-bora':[1250,1300,6.8],'vw-arteon':[1600,2000,6.5],'vw-tiguan-allspace':[1700,2500,7.2],'vw-tiguan-3':[1650,2300,6.8],'vw-amarok-1':[2100,3500,8.5],'vw-caddy-3':[1500,1500,6.5],'vw-caddy-4':[1500,1500,6],'vw-caddy-4-cargo':[1450,1500,5.8],'vw-caddy-5-cargo':[1500,1500,5.8],'vw-polo-6r':[1100,1000,5.5],'vw-polo-aw':[1150,1100,5.3],'vw-polo-aw-fl':[1180,1100,5.4],'vw-golf-6':[1250,1400,6],'vw-golf-7':[1280,1500,5.5],'vw-golf-7-variant':[1350,1500,5.5],'vw-golf-8':[1300,1500,5.4],'vw-passat-b8':[1550,2000,5.8],'vw-tiguan-2':[1600,2000,7],'vw-touran-2':[1500,1600,6],'vw-t6':[2100,2500,8],'vw-id3':[1800,0,16],'vw-egolf':[1600,0,14],'vw-up':[950,0,4.8],'vw-troc':[1350,1500,6.3],'audi-a3-8v':[1300,1500,5.8],'audi-a4-b9':[1550,1800,6],'audi-a6-c7':[1750,2000,6.5],'audi-q5-fy':[1850,2400,7.2],'audi-tt-8s':[1350,0,7],'bmw-1-f20':[1350,1500,6],'bmw-3-f30':[1500,1600,6],'bmw-5-g30':[1650,2000,6.3],'bmw-x1-f48':[1550,1800,6.5],'mb-a-w176':[1350,1400,6],'mb-c-w205':[1550,1800,6],'mb-e-w212':[1700,2100,6.5],'mb-glc-x253':[1800,2500,7],'opel-corsa-e':[1100,1000,5.8],'opel-astra-k':[1300,1500,5.6],'opel-insignia-b':[1500,1800,6.2],'ford-fiesta-7':[1100,900,5.8],'ford-focus-3':[1300,1500,6],'ford-kuga-2':[1650,2000,7.2],'skoda-octavia-3':[1350,1600,5.8],'skoda-fabia-3':[1100,1000,5.2],'skoda-superb-3':[1550,2000,6],'seat-leon-5f':[1300,1500,5.8],'seat-ibiza-kj':[1150,1100,5.3],'toyota-yaris-3':[1050,0,5],'toyota-corolla-e21':[1400,750,4.8],'toyota-rav4-5':[1700,1650,6],'hyundai-i30-3':[1300,1400,6],'hyundai-kona-ev':[1700,0,15],'kia-ceed-3':[1300,1410,5.9],'renault-clio-4':[1100,1000,5.5],'renault-zoe':[1500,0,17],'mazda-mx5-nd':[1050,0,6.5],'porsche-911-991':[1450,0,9.5],'fiat-500':[950,800,5.5],'dacia-sandero-2':[1050,900,5.8],'mini-f56':[1200,750,6],'peugeot-208-2':[1150,1000,5.4],'nissan-qashqai-j11':[1400,1500,6],'volvo-xc60-2':[1900,2400,7]};
+const MX={'vw-polo-4':[1050,1000,6],'vw-bora':[1250,1300,6.8],'vw-arteon':[1600,2000,6.5],'vw-tiguan-allspace':[1700,2500,7.2],'vw-tiguan-3':[1650,2300,6.8],'vw-amarok-1':[2100,3500,8.5],'vw-caddy-3':[1500,1500,6.5],'vw-caddy-4':[1500,1500,6],'vw-caddy-4-cargo':[1450,1500,5.8],'vw-caddy-5-cargo':[1500,1500,5.8],'vw-polo-6r':[1100,1000,5.5],'vw-polo-aw':[1150,1100,5.3],'vw-polo-aw-fl':[1180,1100,5.4],'vw-golf-6':[1250,1400,6],'vw-golf-7':[1280,1500,5.5],'vw-golf-7-variant':[1350,1500,5.5],'vw-golf-8':[1300,1500,5.4],'vw-golf-8-variant':[1380,1600,5.6],'vw-passat-b8':[1550,2000,5.8],'vw-tiguan-2':[1600,2000,7],'vw-touran-2':[1500,1600,6],'vw-t6':[2100,2500,8],'vw-id3':[1800,0,16],'vw-egolf':[1600,0,14],'vw-e-up':[1160,0,12.7],'vw-golf-4':[1150,1300,6.8],'vw-golf-5':[1250,1400,6.5],'vw-golf-plus':[1320,1300,6.2],'vw-golf-sportsvan':[1360,1500,5.5],'vw-taigo':[1200,1100,5.6],'vw-t-roc-2':[1400,1600,5.6],'vw-tayron':[1650,2500,6.8],'vw-touareg-1':[2250,3500,10.5],'vw-touareg-2':[2100,3500,7.8],'vw-touareg-3':[2070,3500,7.5],'vw-up':[950,0,4.8],'vw-troc':[1350,1500,6.3],'audi-a3-8v':[1300,1500,5.8],'audi-a4-b9':[1550,1800,6],'audi-a6-c7':[1750,2000,6.5],'audi-q5-fy':[1850,2400,7.2],'audi-tt-8s':[1350,0,7],'bmw-1-f20':[1350,1500,6],'bmw-3-f30':[1500,1600,6],'bmw-5-g30':[1650,2000,6.3],'bmw-x1-f48':[1550,1800,6.5],'mb-a-w176':[1350,1400,6],'mb-c-w205':[1550,1800,6],'mb-e-w212':[1700,2100,6.5],'mb-glc-x253':[1800,2500,7],'opel-corsa-e':[1100,1000,5.8],'opel-astra-k':[1300,1500,5.6],'opel-insignia-b':[1500,1800,6.2],'ford-fiesta-7':[1100,900,5.8],'ford-focus-3':[1300,1500,6],'ford-kuga-2':[1650,2000,7.2],'skoda-octavia-3':[1350,1600,5.8],'skoda-fabia-3':[1100,1000,5.2],'skoda-superb-3':[1550,2000,6],'seat-leon-5f':[1300,1500,5.8],'seat-ibiza-kj':[1150,1100,5.3],'toyota-yaris-3':[1050,0,5],'toyota-corolla-e21':[1400,750,4.8],'toyota-rav4-5':[1700,1650,6],'hyundai-i30-3':[1300,1400,6],'hyundai-kona-ev':[1700,0,15],'kia-ceed-3':[1300,1410,5.9],'renault-clio-4':[1100,1000,5.5],'renault-zoe':[1500,0,17],'mazda-mx5-nd':[1050,0,6.5],'porsche-911-991':[1450,0,9.5],'fiat-500':[950,800,5.5],'dacia-sandero-2':[1050,900,5.8],'mini-f56':[1200,750,6],'peugeot-208-2':[1150,1000,5.4],'nissan-qashqai-j11':[1400,1500,6],'volvo-xc60-2':[1900,2400,7]};
 const RELB={Toyota:5,Mazda:5,Porsche:4,Volvo:4,Hyundai:4,Kia:4,Dacia:3.5,'Škoda':3.5,VW:3.5,SEAT:3.5,Audi:3,BMW:3,'Mercedes-Benz':3,Opel:3,Ford:3,Nissan:3,Renault:2.5,Fiat:2.5,MINI:2.5,Peugeot:2.5};
-const RELM={'vw-golf-6':2.5,'vw-touran-2':3,'toyota-rav4-5':5,'bmw-1-f20':2.5,'ford-focus-3':2.5};
+const RELM={'vw-golf-6':2.5,'vw-golf-5':2.5,'vw-golf-4':3.5,'vw-touareg-1':2,'vw-golf-plus':3,'vw-touran-2':3,'toyota-rav4-5':5,'bmw-1-f20':2.5,'ford-focus-3':2.5};
 const mx=c=>{const m=MX[c.mid]||[1400,1200,6.5];const el=c.fuel==='Elektro';return {kg:m[0],tow:el?0:m[1],cons:el?m[2]:(c.fuel==='Diesel'?m[2]*.85:m[2]*(1+(c.ps-(c.bps||c.ps))/(c.bps||c.ps)*.3)),rel:RELM[c.mid]||RELB[c.b]||3}};
 const FUEL={Benzin:1.75,Diesel:1.65,Hybrid:1.75,Elektro:.39};
 const TRAILERS=[{id:'t20',n:'Autotransporter 2,0 t',zgg:2000,leer:450,p:2400},{id:'t27',n:'Autotransporter 2,7 t',zgg:2700,leer:550,p:3600},{id:'t35',n:'Autotransporter 3,5 t',zgg:3500,leer:650,p:5200}];
@@ -424,10 +446,12 @@ function towCheck(pv,car){const tr=TRAILERS.find(t=>t.id===S.trailer);if(!tr)ret
  if(ck>tr.zgg-tr.leer)return `Auto (${num(ck)} kg) zu schwer für den Anhänger (max. ${num(tr.zgg-tr.leer)} kg)`;
  if(ck+tr.leer>m.tow)return `Gespann zu schwer: ${num(ck+tr.leer)} kg > Anhängelast ${num(m.tow)} kg`;
  const L=needLic(pv,tr);if(!hasLic(L))return `Führerschein ${L} nötig`;if(pv.status!=='hof')return `${pv.b} ${pv.m} ist gerade nicht verfügbar`;return ''}
+function fbAdd(pv,e){pv.fb=pv.fb||[];e.t=e.t||S.t;pv.fb.unshift(e);if(pv.fb.length>300)pv.fb.length=300}
+function fbTrip(pv,km,k,r,z,c){const k0=pv.km;fbAdd(pv,{k,km0:k0,km1:k0+km,r,z,c:c||0});return pvWear(pv,km)}
 function pvWear(pv,km){
  pv.km+=km;pv.cond=Math.max(10,Math.round(pv.cond-km/2500));const due=pv.km>=pv.svcKm||S.t>=pv.svcT,r=mx(pv).rel;
  const p=km/1000*.006*(6-r)*(due?2.2:1)*(pv.cond<50?1.5:1);
- if(Math.random()<p){const pool=DEF.filter(d=>pv.fuel!=='Elektro'||!/Kupplung|Öl|Auspuff|Steuerkette|Turbo|Wasserpumpe/.test(d[0])),d=pick(pool);pv.defects.push({n:d[0],c:r50(d[1]*rnd(.8,1.25)*(pv.base>50000?1.6:pv.base>35000?1.25:1)),tv:d[2],k:true});S.money-=180;log(`Panne mit ${pv.b} ${pv.m}: ${d[0]} – Abschleppen 180 €${due?' (Inspektion war überfällig)':''}`,'r');note(`🔧 Panne unterwegs: ${d[0]} (−180 € Abschleppen)`,'r');return 3}
+ if(Math.random()<p){const pool=DEF.filter(d=>pv.fuel!=='Elektro'||!/Kupplung|Öl|Auspuff|Steuerkette|Turbo|Wasserpumpe/.test(d[0])),d=pick(pool);pv.defects.push({n:d[0],c:r50(d[1]*rnd(.8,1.25)*(pv.base>50000?1.6:pv.base>35000?1.25:1)),tv:d[2],k:true});S.money-=180;fbAdd(pv,{k:'pn',km0:pv.km,z:`Panne: ${d[0]} – abgeschleppt${due?' (Inspektion überfällig)':''}`,c:180});log(`Panne mit ${pv.b} ${pv.m}: ${d[0]} – Abschleppen 180 €${due?' (Inspektion war überfällig)':''}`,'r');note(`🔧 Panne unterwegs: ${d[0]} (−180 € Abschleppen)`,'r');return 3}
  return 0;
 }
 const svcCost=pv=>r50((150+pv.base*.006)*(lv('kw')>=2?.6:1));
@@ -450,7 +474,7 @@ const SVGDEFS=`<svg width="0" height="0" style="position:absolute"><defs><linear
 document.body.insertAdjacentHTML('afterbegin',SVGDEFS);
 /* ---------- Fotos je Modell (eigene Bilder des Spielers) ---------- */
 /* Foto-Zuordnung: Modell ohne eigenes Bild → Bild eines anderen Modells (vorläufig) */
-const PALIAS={'vw-polo-aw':'vw-polo-aw-fl'};
+const PALIAS={'vw-polo-aw':'vw-polo-aw-fl','vw-up':'vw-e-up'};
 const PSET=window.PSET||{},PDATA={},PCACHE={};let prr=0;
 function psetData(mid){if(PDATA[mid])return PDATA[mid];PDATA[mid]=new Promise(res=>{const s=PSET[mid];let n=0;const ib=new Image(),im=new Image();const fin=()=>{if(++n<2)return;const w=ib.naturalWidth,h=ib.naturalHeight,cv=document.createElement('canvas');cv.width=w;cv.height=h;const x=cv.getContext('2d');x.drawImage(ib,0,0);const B=x.getImageData(0,0,w,h);x.clearRect(0,0,w,h);x.drawImage(im,0,0);const M=x.getImageData(0,0,w,h);res({w,h,B,M,cv})};ib.onload=fin;im.onload=fin;ib.onerror=im.onerror=()=>res(null);ib.src=s.b;im.src=s.m});return PDATA[mid]}
 async function recolor(mid,color,rim,inter){
@@ -465,7 +489,7 @@ async function recolor(mid,color,rim,inter){
  const x=cv.getContext('2d');x.putImageData(o,0,0);return cv.toDataURL('image/png');
 }
 function pic(c,big){
- const pm=PALIAS[c.mid]||c.mid;
+ let pm=PALIAS[c.mid]||c.mid;if(c.trim&&/^(GTI|R)$/.test(c.trim)&&PSET[pm+'-'+c.trim.toLowerCase()])pm=pm+'-'+c.trim.toLowerCase();
  const key=`${pm}|${c.color}|${c.rim||'normal'}|${c.inter||'Schwarz'}`;
  if(PSET[pm]){if(PCACHE[key])return `<img src="${PCACHE[key]}" alt="${esc(c.b+' '+c.m)} in ${esc(c.color)}">`;if(PCACHE[key]!==0){PCACHE[key]=0;recolor(pm,c.color,c.rim||'normal',c.inter||'Schwarz').then(u=>{PCACHE[key]=u||'';if(u&&!prr){prr=requestAnimationFrame(()=>{prr=0;if(S)render();else if(!$('#ob').hidden)renderOB()})}})}return carSVG(c.cat,c.color)}
  return carSVG(c.cat,c.color)}
@@ -521,13 +545,13 @@ const resH=()=>lv('mg')>=3?1:2;
 function genCar(o){o=o||{};
  const cy=curYear(),ma=o.maxAge||24,M=pick(MODELS.filter(m=>m.y0<cy&&m.y1>=cy-ma-1));
  const year=ri(Math.max(M.y0,cy-ma),Math.min(M.y1,cy-1)),age=cy-year;
- const EL=M.eng.filter(e=>year>=(e[3]||0)&&year<=(e[4]||9999)),E=pick(EL.length?EL:M.eng),ps=E[1];
+ const EL0=M.eng.filter(e=>year>=(e[3]||0)&&year<=(e[4]||9999)),EL=EL0.length?EL0:M.eng,SPR=/\b(GTI|R32|Cupra|John Cooper Works|SQ5|TTS|S3)\b|^(R|ST|N|RS) /,ELn=EL.filter(e=>!SPR.test(e[0]));let E=pick(EL);if(SPR.test(E[0])&&ELn.length&&Math.random()<.6)E=pick(ELn);const ps=E[1];
  const km=Math.max(3000,Math.round((age*rnd(7000,21000)+rnd(0,15000))/1000)*1000);
  const cond=clamp(Math.round(95-age*3.2-km/12000+rnd(-18,12)+(o.cond||0)),12,98);
  const nd=cond>80?ri(0,1):cond>55?ri(0,3):ri(1,4);const defs=[];const pool=DEF.filter(d=>E[2]!=='Elektro'||!/Kupplung|Öl|Auspuff|Steuerkette|Turbo|Wasserpumpe/.test(d[0]));
  for(let i=0;i<nd&&pool.length;i++){const d=pool.splice(ri(0,pool.length-1),1)[0];defs.push({n:d[0],c:r50(d[1]*rnd(.8,1.25)*(M.base>50000?1.6:M.base>35000?1.25:1)),tv:d[2],k:Math.random()<(o.known??.6)})}
  const accident=Math.random()<.22+age*.01;
- const SP=/\b(GTI|Cupra|John Cooper Works|SQ5|TTS|S3)\b|^(R|ST|N|RS) /.exec(E[0]);
+ const SP=/\b(GTI|R32|Cupra|John Cooper Works|SQ5|TTS|S3)\b|^(R|ST|N|RS) /.exec(E[0]);
  const TR=M.trims.filter(t=>year>=t[3]&&year<=t[4]),tr=SP?[(SP[1]||SP[2]),1,['LED-Scheinwerfer','Sitzheizung']]:TR.length?pick(TR):null;
  const fl=tr?tr[2].slice():[];const nf=ri(0,3);for(let i=0;i<nf;i++){const f=pick(FEATS);if(!fl.includes(f))fl.push(f)}
  return {trim:tr?tr[0]:'',tf:tr?tr[1]:1,rim:pickRim(),inter:pickInt(),mid:M.id,b:M.b,m:M.m,cat:M.cat,base:M.base,bps:Math.min(...M.eng.map(e=>e[1])),year,gen:M.gen,disp:E[0],km,fuel:E[2],ps,color:pickPaint(),cond,defects:defs,accident,claim:accident&&Math.random()<(o.lie??.4),tuv:ri(0,24),feats:fl};
@@ -610,6 +634,7 @@ function tick(){
 function daily(){
  const d=dt(S.t),day=d.getUTCDate(),m=d.getUTCMonth();
  const mm=mkt();
+ if(d.getUTCDay()===1)S.pv.forEach(v=>{if(v.status!=='hof'||!drivable(v))return;const km=ri(60,240),fc=fuelCost(v,km);S.money-=fc;fbTrip(v,km,'p','Wohnort & Umgebung · '+pick(['Einkäufe & Alltag','Arbeitsweg & Erledigungen','Wochenendausflug','Besuch bei Familie','Bank, Post & Behörden']),'Privatfahrten der letzten Woche',fc)});
  STK.forEach(k=>{const s=S.stocks[k.s];let r=k.mu+k.vol*gauss();if(k.s==='MBL')r+=(mm.f-1)*.01;if(Math.random()<.01)r+=rnd(-.08,.08);s.p=Math.max(.5,+(s.p*Math.exp(r)).toFixed(2));s.h.push(s.p);if(s.h.length>120)s.h.shift();
   if(day===15&&k.mo.includes(m)&&s.own>0&&k.div>0){const per=s.p*k.div/k.mo.length,sum=per*s.own;S.money+=sum;note(`Dividende ${k.n}: +${eur2(sum)}`,'g');log(`Dividende ${k.n}: +${eur2(sum)}`,'g')}});
  for(const c of S.comp.slice()){if(S.t>=c.t){S.comp.splice(S.comp.indexOf(c),1);S.money-=c.cost;S.rep=Math.max(0,S.rep-c.rep);note(`Reklamation: ${c.x} – ${eur(c.cost)}, Ruf −${c.rep}`,'r');log(`Reklamation ${c.car}: ${c.x} (−${eur(c.cost)}, Ruf −${c.rep})`,'r')}}
@@ -893,8 +918,8 @@ function vCo(){
   <div class="card"><h2>📈 Statistik</h2><div class="kv"><div><small>Gekauft</small><b>${S.stats.bought}</b></div><div><small>Verkauft</small><b>${S.stats.sold}</b></div><div><small>Ø Gewinn</small><b>${eur(S.stats.sold?S.stats.profit/S.stats.sold:0)}</b></div><div><small>Bester Deal</small><b>${eur(S.stats.best)}</b></div></div></div>`;
  }else if(t==='fuhrpark'){
   const tr=TRAILERS.find(x=>x.id===S.trailer);
-  h+=`<div class="card"><h2>🚘 Privatwagen (${S.pv.length}/2)</h2>${S.pv.map(v=>{const m=mx(v),due=v.km>=v.svcKm||S.t>=v.svcT;return `<div class="card" style="background:var(--c2)"><div class="row"><div class="pic">${pic(v)}</div><div class="f1"><b>${v.b} ${v.m}</b> <span class="mu sm">${esc(v.disp)}</span><div class="mu xs">${num(v.km)} km · Zustand ${v.cond} % · ${num(m.kg)} kg · Anhängelast ${m.tow?num(m.tow)+' kg':'keine'} · ${hasHitch(v)?'AHK ✓':'keine AHK'}</div><div class="xs ${due?'rd':'gr'}">${due?'⚠ Inspektion überfällig – Pannenrisiko erhöht':`Inspektion in ${num(Math.max(0,v.svcKm-v.km))} km oder bis ${dshort(v.svcT)}`}</div>${v.defects.length?`<div class="xs or">Mängel: ${v.defects.map(d=>d.n).join(', ')}</div>`:''}<div class="mu xs">Versicherung & Steuer ${eur(pvCost(v))}/Mon · Zuverlässigkeit ${'★'.repeat(Math.round(m.rel))}${'☆'.repeat(5-Math.round(m.rel))}</div></div></div>
-   <div class="row wr" style="gap:6px;margin-top:8px"><button class="btn s ${due?'p':''}" ${v.status!=='hof'?'disabled':''} data-a="pvsvc" data-x="${v.id}">Inspektion & Ölwechsel · ${eur(svcCost(v))} · 2 h</button>${v.defects.length?`<button class="btn s" data-a="pvfix" data-x="${v.id}">Mängel beheben · ${eur(v.defects.reduce((a,d)=>a+d.c,0)*repMul())}</button>`:''}${!hasHitch(v)&&m.tow?`<button class="btn s" data-a="hitch" data-x="${v.id}">AHK nachrüsten · ${eur(r50(750*(v.base>40000?1.3:1)))}</button>`:''}<button class="btn s o" data-a="pvback" data-x="${v.id}">Zurück in den Bestand</button></div></div>`}).join('')||'<p class="mu sm">Noch kein Privatwagen. Öffne ein Auto aus deinem Bestand und tippe „Als Privatwagen nutzen“. Für Anhänger-Abholungen braucht er eine Anhängerkupplung und genug Anhängelast.</p>'}</div>
+  h+=`<div class="card"><h2>🚘 Privatwagen (${S.pv.length}/2)</h2>${S.pv.map(v=>{const m=mx(v),due=v.km>=v.svcKm||S.t>=v.svcT;return `<div class="card" style="background:var(--c2)"><div class="row"><div class="pic">${pic(v)}</div><div class="f1"><b>${v.b} ${v.m}</b> <span class="mu sm">${esc(v.disp)}</span><div class="mu xs">${num(v.km)} km · Zustand ${v.cond} % · ${num(m.kg)} kg · Anhängelast ${m.tow?num(m.tow)+' kg':'keine'} · ${hasHitch(v)?'AHK ✓':'keine AHK'}</div><div class="xs ${due?'rd':'gr'}">${due?'⚠ Inspektion überfällig – Pannenrisiko erhöht':`Inspektion in ${num(Math.max(0,v.svcKm-v.km))} km oder bis ${dstr(v.svcT).split(' ')[0]}`}</div>${v.defects.length?`<div class="xs or">Mängel: ${v.defects.map(d=>d.n).join(', ')}</div>`:''}<div class="mu xs">Versicherung & Steuer ${eur(pvCost(v))}/Mon · Zuverlässigkeit ${'★'.repeat(Math.round(m.rel))}${'☆'.repeat(5-Math.round(m.rel))}</div></div></div>
+   <div class="row wr" style="gap:6px;margin-top:8px"><button class="btn s ${due?'p':''}" ${v.status!=='hof'?'disabled':''} data-a="pvsvc" data-x="${v.id}">Inspektion & Ölwechsel · ${eur(svcCost(v))} · 2 h</button>${v.defects.length?`<button class="btn s" data-a="pvfix" data-x="${v.id}">Mängel beheben · ${eur(v.defects.reduce((a,d)=>a+d.c,0)*repMul())}</button>`:''}${!hasHitch(v)&&m.tow?`<button class="btn s" data-a="hitch" data-x="${v.id}">AHK nachrüsten · ${eur(r50(750*(v.base>40000?1.3:1)))}</button>`:''}<button class="btn s" data-a="fbook" data-x="${v.id}">📒 Fahrtenbuch${v.fb&&v.fb.length?` (${v.fb.length})`:''}</button><button class="btn s o" data-a="pvback" data-x="${v.id}">Zurück in den Bestand</button></div></div>`}).join('')||'<p class="mu sm">Noch kein Privatwagen. Öffne ein Auto aus deinem Bestand und tippe „Als Privatwagen nutzen“. Für Anhänger-Abholungen braucht er eine Anhängerkupplung und genug Anhängelast.</p>'}</div>
   <div class="card"><h2>🛻 Autotransport-Anhänger</h2>${tr?`<div class="li"><div><b>${tr.n}</b><div class="mu xs">zGG ${num(tr.zgg)} kg · leer ${num(tr.leer)} kg · Nutzlast ${num(tr.zgg-tr.leer)} kg</div></div><button class="btn s o" data-a="trsell">Verkaufen · ${eur(tr.p*.7)}</button></div>`:TRAILERS.map(x=>`<div class="li"><div><b>${x.n}</b><div class="mu xs">zGG ${num(x.zgg)} kg · leer ${num(x.leer)} kg · Nutzlast ${num(x.zgg-x.leer)} kg</div></div><button class="btn s p" data-a="trbuy" data-x="${x.id}">${eur(x.p)}</button></div>`).join('')}
   ${tr?`<div class="li"><div><b>Tempo-100-Zulassung</b><div class="mu xs">Auf der Autobahn 100 statt 80 km/h – Gespann-Fahrten deutlich schneller</div></div>${S.t100?'<span class="tag gr">✓</span>':`<button class="btn s p" data-a="t100">150 € · 2 h</button>`}</div>`:''}<p class="mu xs" style="margin-bottom:0">Gespann-Regel: Leergewicht Anhänger + Auto ≤ Anhängelast deines Privatwagens. Ohne Tempo-100-Zulassung max. 80 km/h.</p></div>
   <div class="card"><h2>🪪 Führerschein</h2><div class="li"><div><b>Klasse B</b><div class="mu xs">Gespann bis 3.500 kg zGG</div></div><span class="tag gr">✓</span></div>${Object.entries(LIC).map(([k,L])=>`<div class="li"><div><b>${L.n}</b><div class="mu xs">${L.d}</div></div>${S.lic[k]||(k==='B96'&&S.lic.BE)?'<span class="tag gr">✓</span>':`<button class="btn s p" data-a="lic" data-x="${k}">${eur(L.c)} · ${L.h} h</button>`}</div>`).join('')}
@@ -1009,6 +1034,19 @@ SH.neg=id=>{
  <div class="msgs">${n.msgs.map(m=>`<div class="bub ${m.f==='me'?'me':m.f==='s'?'sys':'th'}">${esc(m.x)}${m.a?`<br><span class="am">${eur(m.a)}</span>`:''}</div>`).join('')}</div>`,bottom:1,
  foot:n.deal?`<button class="btn p full" data-a="pickup" data-x="${l.id}">Zum Kauf · ${eur(n.deal)}</button>`:n.dead?`<button class="btn o full" data-a="close">Schließen</button>`:`<div style="width:100%"><div class="row" style="margin-bottom:8px"><input id="bid" class="ipt f1" inputmode="numeric" placeholder="z. B. ${num(r100(n.ask*.93))}"><button class="btn p" data-a="bid" data-x="${l.id}">Bieten</button></div><button class="btn g full" data-a="acceptask" data-x="${l.id}">${eur(n.ask)} akzeptieren</button></div>`};
 };
+SH.fb=id=>{
+ const v=S.pv.find(x=>x.id===id);if(!v)return null;const L=v.fb||[],f=U.fbf||'all';
+ const tr=L.filter(e=>e.k==='g'||e.k==='p'),kg=tr.filter(e=>e.k==='g').reduce((a,e)=>a+e.km1-e.km0,0),kp=tr.filter(e=>e.k==='p').reduce((a,e)=>a+e.km1-e.km0,0),tot=kg+kp;
+ const fuel=tr.reduce((a,e)=>a+(e.c||0),0),ws=L.filter(e=>e.k==='w'||e.k==='pn').reduce((a,e)=>a+(e.c||0),0);
+ const IC={g:['💼','Geschäftlich'],p:['🏠','Privat'],w:['🔧','Werkstatt'],pn:['⚠️','Panne'],s:['📌','Vermerk']};
+ const sel=f==='all'?L:f==='trip'?tr:L.filter(e=>e.k==='w'||e.k==='pn');
+ const chip=(k,n)=>`<button class="btn s ${f===k?'p':'o'}" data-a="fbf" data-x="${k}">${n}</button>`;
+ const row=e=>{const[i,n]=IC[e.k]||IC.s;return `<div class="li" style="align-items:flex-start"><div class="f1"><div class="mu xs" style="font-weight:800;letter-spacing:.04em">${dstr(e.t).toUpperCase()} · ${i} ${n.toUpperCase()}</div><b class="sm">${esc(e.z||'')}</b>${e.r?`<div class="mu xs">${esc(e.r)}</div>`:''}<div class="mu xs">${e.km1!=null?`${num(e.km0)} → ${num(e.km1)} km · <b style="color:var(--ink)">${num(e.km1-e.km0)} km</b>`:`Kilometerstand ${num(e.km0)} km`}</div></div>${e.c?`<b class="sm ${e.k==='pn'?'rd':''}" style="white-space:nowrap">${eur(e.c)}</b>`:''}</div>`};
+ return {title:`Fahrtenbuch · ${v.b} ${v.m}`,body:`<div class="card"><div class="row"><div class="pic">${pic(v)}</div><div class="f1"><b>${v.b} ${v.m}</b><div class="mu xs">${esc(v.disp||'')} · Kilometerstand ${num(v.km)} km</div></div></div>
+ <div class="kv" style="margin-top:12px"><div><small>🛣️ Gefahren</small><b>${num(tot)} km</b></div><div><small>💼 Geschäftlich</small><b>${num(kg)} km${tot?` · ${Math.round(kg/tot*100)} %`:''}</b></div><div><small>🏠 Privat</small><b>${num(kp)} km${tot?` · ${Math.round(kp/tot*100)} %`:''}</b></div><div><small>⛽ Sprit</small><b>${eur(fuel)}</b></div><div><small>🔧 Werkstatt & Pannen</small><b>${eur(ws)}</b></div><div><small>📝 Einträge</small><b>${L.length}</b></div></div></div>
+ <div class="row wr" style="gap:6px;margin-bottom:10px">${chip('all','Alle')}${chip('trip','Fahrten')}${chip('ws','Werkstatt')}</div>
+ <div class="card">${sel.map(row).join('')||'<p class="mu sm" style="margin:0">Noch keine Einträge. Fahrten mit Anhänger tragen sich automatisch ein, Privatfahrten jeden Montag.</p>'}</div>`,
+ foot:`<button class="btn o full" data-a="close">Schließen</button>`}};
 SH.pickup=id=>{
  const l=S.listings.find(x=>x.id===id);if(!l)return null;const price=l.neg&&l.neg.deal?l.neg.deal:l.price;
  const opts=pickOpts(l);if(!U.pick||!opts.find(o=>o.id===U.pick&&!o.dis))U.pick=(opts.find(o=>!o.dis)||opts[0]).id;const o=opts.find(x=>x.id===U.pick);
@@ -1271,7 +1309,7 @@ A.bid=id=>{
  done();
 };
 A.acceptask=id=>{const l=S.listings.find(x=>x.id===id);const n=l&&l.neg;if(!n)return;n.deal=n.ask;n.msgs.push({f:'me',x:`Einverstanden: ${eur(n.ask)}`,a:n.ask});if(n.ask<l.price)goal('negotiate');save();openSheet('pickup',id)};
-A.pickup=id=>openSheet('pickup',id);
+A.fbook=id=>{U.fbf='all';openSheet('fb',id)};A.fbf=x=>{U.fbf=x;renderSheet()};A.pickup=id=>openSheet('pickup',id);
 A.pick=x=>{const l=S.listings.find(y=>y.id===U.sheet.arg);const o=l&&pickOpts(l).find(y=>y.id===x);if(o&&o.dis){toast(o.dis,'r');return}U.pick=x;renderSheet()};
 A.buy=id=>{
  const l=S.listings.find(x=>x.id===id);if(!l)return;const price=l.neg&&l.neg.deal?l.neg.deal:l.price;const o=pickOpts(l).find(x=>x.id===U.pick);
@@ -1284,7 +1322,7 @@ A.buy=id=>{
  S.listings.splice(S.listings.indexOf(l),1);S.cars.push(c);S.stats.bought++;goal('buy');
  log(`Gekauft: ${c.b} ${c.m} für ${eur(price)} + ${eur(o.c)} Abholung`);
  closeSheet();
- if(o.id==='self'||o.pv){let extra=0;const pv=o.pv&&S.pv.find(y=>y.id===o.pv);if(pv){pv.status='unterwegs';extra=pvWear(pv,2*l.dist)}busy(o.h+extra,o.st,0);if(pv)pv.status='hof';S.energy=clamp(S.energy-o.en,0,100);if(o.id==='self')c.km+=l.dist;c.status='hof';c.job=null;note(`${c.b} ${c.m} steht auf deinem Hof`,'g');if(staffOf('me').length)checkCar(c)}
+ if(o.id==='self'||o.pv){let extra=0;const pv=o.pv&&S.pv.find(y=>y.id===o.pv);if(pv){pv.status='unterwegs';extra=fbTrip(pv,2*l.dist,'g',`${S.city} → ${l.city} → ${S.city}`,`Abholung ${c.b} ${c.m} mit Anhänger`,o.c)}busy(o.h+extra,o.st,0);if(pv)pv.status='hof';S.energy=clamp(S.energy-o.en,0,100);if(o.id==='self')c.km+=l.dist;c.status='hof';c.job=null;note(`${c.b} ${c.m} steht auf deinem Hof`,'g');if(staffOf('me').length)checkCar(c)}
  else{c.until=S.t+o.h}
  U.tab='cars';done();
 };
@@ -1377,11 +1415,11 @@ A.placebid=id=>{const a=S.auctions.find(x=>x.id===id);if(!a)return;if(!wwActive(
  a.my=U.bid;a.outN=0;const n=aCur(a);log(`Gebot ${a.b} ${a.m}: Max ${eur(a.my)}`);toast(n.lead?`Du führst mit ${eur(n.cur)} 🔨`:`Sofort überboten – aktuell ${eur(n.cur)}`,n.lead?'g':'r');done()};
 A.dwok=()=>{S.dwOk=true;done()};
 
-A.topv=id=>{const c=S.cars.find(x=>x.id===id);if(!c||c.kom)return;if(S.pv.length>=2){toast('Maximal 2 Privatwagen.','r');return}c.listed=0;S.chats.forEach(ch=>{if(ch.car===id&&ch.open){ch.open=false;ch.msgs.push({f:'s',x:'Auto ist nicht mehr zu verkaufen.'})}});S.cars.splice(S.cars.indexOf(c),1);c.status='hof';c.svcKm=c.km+15000;c.svcT=S.t+24*365;S.pv.push(c);log(`${c.b} ${c.m} ist jetzt Privatwagen`,'g');toast('Jetzt unter Unternehmen → Fuhrpark','g');closeSheet();done()};
-A.pvback=id=>{const v=S.pv.find(x=>x.id===id);if(!v)return;if(S.cars.length>=loc().cars){toast('Kein Stellplatz im Bestand frei.','r');return}S.pv.splice(S.pv.indexOf(v),1);S.cars.push(v);log(`${v.b} ${v.m} zurück im Verkaufsbestand (${num(v.km)} km)`);done()};
-A.pvsvc=id=>{const v=S.pv.find(x=>x.id===id);if(!v||!pay(svcCost(v)))return;busy(2,1,2);v.svcKm=v.km+15000;v.svcT=S.t+24*365;v.cond=Math.min(98,v.cond+2);toast('Inspektion erledigt ✓','g');log(`Inspektion ${v.b} ${v.m}: ${eur(svcCost(v))}`);done()};
-A.pvfix=id=>{const v=S.pv.find(x=>x.id===id);if(!v)return;const c=Math.round(v.defects.reduce((a,d)=>a+d.c,0)*repMul());if(!pay(c))return;busy(Math.max(1,Math.round(c/250)),1,2);v.defects=[];toast('Privatwagen repariert ✓','g');done()};
-A.hitch=id=>{const c=S.cars.find(x=>x.id===id)||S.pv.find(x=>x.id===id);if(!c||hasHitch(c)||!mx(c).tow)return;const cost=r50(750*(c.base>40000?1.3:1));if(!pay(cost))return;if(c.costs!=null&&S.cars.includes(c))c.costs+=cost;busy(4,1,2);c.feats.push('Anhängerkupplung');toast('Anhängerkupplung montiert ✓','g');done()};
+A.topv=id=>{const c=S.cars.find(x=>x.id===id);if(!c||c.kom)return;if(S.pv.length>=2){toast('Maximal 2 Privatwagen.','r');return}c.listed=0;S.chats.forEach(ch=>{if(ch.car===id&&ch.open){ch.open=false;ch.msgs.push({f:'s',x:'Auto ist nicht mehr zu verkaufen.'})}});S.cars.splice(S.cars.indexOf(c),1);c.status='hof';c.svcKm=c.km+15000;c.svcT=S.t+24*365;c.fb=[];fbAdd(c,{k:'s',km0:c.km,z:'In den Fuhrpark übernommen'});S.pv.push(c);log(`${c.b} ${c.m} ist jetzt Privatwagen`,'g');toast('Jetzt unter Unternehmen → Fuhrpark','g');closeSheet();done()};
+A.pvback=id=>{const v=S.pv.find(x=>x.id===id);if(!v)return;if(S.cars.length>=loc().cars){toast('Kein Stellplatz im Bestand frei.','r');return}fbAdd(v,{k:'s',km0:v.km,z:'Zurück in den Verkaufsbestand'});S.pv.splice(S.pv.indexOf(v),1);S.cars.push(v);log(`${v.b} ${v.m} zurück im Verkaufsbestand (${num(v.km)} km)`);done()};
+A.pvsvc=id=>{const v=S.pv.find(x=>x.id===id);if(!v||!pay(svcCost(v)))return;busy(2,1,2);fbAdd(v,{k:'w',km0:v.km,z:'Inspektion & Ölwechsel',c:svcCost(v)});v.svcKm=v.km+15000;v.svcT=S.t+24*365;v.cond=Math.min(98,v.cond+2);toast('Inspektion erledigt ✓','g');log(`Inspektion ${v.b} ${v.m}: ${eur(svcCost(v))}`);done()};
+A.pvfix=id=>{const v=S.pv.find(x=>x.id===id);if(!v)return;const c=Math.round(v.defects.reduce((a,d)=>a+d.c,0)*repMul());if(!pay(c))return;busy(Math.max(1,Math.round(c/250)),1,2);fbAdd(v,{k:'w',km0:v.km,z:'Reparatur: '+v.defects.map(d=>d.n).join(', '),c});v.defects=[];toast('Privatwagen repariert ✓','g');done()};
+A.hitch=id=>{const c=S.cars.find(x=>x.id===id)||S.pv.find(x=>x.id===id);if(!c||hasHitch(c)||!mx(c).tow)return;const cost=r50(750*(c.base>40000?1.3:1));if(!pay(cost))return;if(c.costs!=null&&S.cars.includes(c))c.costs+=cost;busy(4,1,2);c.feats.push('Anhängerkupplung');if(S.pv.includes(c))fbAdd(c,{k:'w',km0:c.km,z:'Anhängerkupplung nachgerüstet',c:cost});toast('Anhängerkupplung montiert ✓','g');done()};
 A.trbuy=id=>{const t=TRAILERS.find(x=>x.id===id);if(!t||!pay(t.p))return;S.trailer=id;log(`Anhänger gekauft: ${t.n}`);done()};
 A.trsell=()=>{const t=TRAILERS.find(x=>x.id===S.trailer);if(!t)return;S.money+=Math.round(t.p*.7);S.trailer=null;S.t100=false;done()};
 A.t100=()=>{if(!S.trailer||S.t100||!pay(150))return;busy(2,1,2);S.t100=true;toast('Tempo-100-Zulassung eingetragen ✓','g');done()};
@@ -1415,7 +1453,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&U.sheet)A.close();i
 document.addEventListener('input',e=>{if(e.target.id==='price'){const v=parseInt(e.target.value.replace(/\D/g,''),10);if(v)U.price=v}});
 document.addEventListener('focusout',e=>{if(e.target.id==='price'&&U.sheet&&U.sheet.fn==='car')renderSheet()});
 S=load();
-if(S){S.auctions=S.auctions||[];S.pv=S.pv||[];if(S.trailer===undefined)S.trailer=null;S.lic=S.lic||{B96:false,BE:false};if(S.ww===undefined)S.ww=null;
+if(S){S.auctions=S.auctions||[];S.pv=S.pv||[];S.pv.forEach(v=>{if(!v.fb){v.fb=[];fbAdd(v,{k:'s',km0:v.km,z:'Fahrtenbuch angelegt'})}});if(S.trailer===undefined)S.trailer=null;S.lic=S.lic||{B96:false,BE:false};if(S.ww===undefined)S.ww=null;
 for(const c of (S.cars||[]).concat(S.listings||[]))if(c.est&&c.est!==1&&c.eb==null){const v=value(c,true);c.eb=clamp((c.est/v-1)/(c.estAcc||.35),-1,1);c.estV=v;c.estSnap=estSnap(c);c.est=1}
 S.orders=S.orders||[];S.xp=S.xp||{};if(S.score==null)S.score=60;S.negDays=S.negDays||0;S.revCur=S.revCur||0;S.revHist=S.revHist||[];if(!S.loans){S.loans=[];if(S.loan>0)S.loans.push({id:'K0',b:'spk',amt:S.loan,rest:S.loan,rate:6.9,term:36,left:36,t:S.t})}delete S.loan}
 if(S&&S.cars.concat(S.listings).some(c=>!c.mid)){S.listings=[];}

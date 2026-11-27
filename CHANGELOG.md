@@ -1,5 +1,23 @@
 # Changelog – Autohändler
 
+## v0.13.3 – 27.11.2026
+- Eigene Fotos für Sportversionen: Golf VII GTI, Golf VIII GTI, Golf VI R, Golf VII R (erscheinen automatisch bei GTI bzw. R)
+- Golf VII: GTI, GTI Performance, GTI TCR, R (300/310 PS) · Golf VIII: GTI (245/265 PS), GTI Clubsport, R (320/333 PS) · Golf VI: R (270 PS)
+- Sportversionen sind seltener in den Börsen (ca. jedes 8. Auto des Modells)
+
+## v0.13.2 – 27.11.2026
+- 11 neue VW-Modelle mit Foto: Golf IV, Golf V, Golf Plus, Golf Sportsvan, Taigo, T-Roc II, Tayron, Touareg I, II und III, e-up! (up! nutzt vorläufig das e-up!-Foto) – jetzt 77 Modelle, 30 mit Foto
+
+## v0.13.1 – 27.11.2026
+- Neue Fotos: VW Golf VIII, Golf VIII Variant (neu im Spiel), Golf VI – jetzt 66 Modelle, 18 mit Foto
+- Golf VIII und Golf VIII Variant bis 2025 inkl. Facelift-Motoren (1.5 TSI 116 PS, 2.0 TDI 116 PS); Variant auch als Alltrack 200 PS
+
+## v0.13.0 – 27.11.2026
+- Fahrtenbuch für Privatwagen (Unternehmen → Fuhrpark → 📒 Fahrtenbuch): jede Fahrt mit Datum, Strecke, Anlass, Kilometerstand von/bis und Spritkosten
+- Geschäftlich (Anhänger-Abholungen) und privat (wöchentliche Alltagsfahrten) getrennt, mit Anteil in Prozent
+- Inspektionen, Reparaturen, Anhängerkupplung und Pannen stehen ebenfalls drin; Filter Alle / Fahrten / Werkstatt
+- Inspektionsdatum im Fuhrpark jetzt mit Jahr
+
 ## v0.12.2 – 27.11.2026
 - Startbildschirm: statt des gelben Symbol-Sportwagens steht jetzt ein echter VW Golf VII in Gelb
 
