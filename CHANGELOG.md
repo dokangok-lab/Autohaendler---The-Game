@@ -1,5 +1,16 @@
 # Changelog – Autohändler
 
+## v0.14.0 – 28.11.2026 · Großes Geschäfts-Update
+- Verhandeln neu: Verkäufer und Käufer haben Persönlichkeiten (entspannt, fair, stur, egozentrisch, hat es eilig) und eine Stimmung von 0 % (entspannt) bis 100 % (gereizt). Bei 100 % bricht das Gegenüber beleidigt ab.
+- Neuer Skill „Menschenkenntnis“ (Einkauf): zeigt Stimmung, Persönlichkeit und die Schmerzgrenze (grob/genau)
+- Mit Marktwert argumentieren: nach einer Recherche kannst du dein Angebot mit dem Marktwert begründen
+- Realistischere Preise: Verkäufer mit Mondpreisen gehen bis in die Nähe des echten Werts runter
+- Unternehmen → Geschäfte: Zusatz-Stellplätze (jeder weitere teurer), Vorführwagen, Probefahrt-Tage, Rennen (Rennstrecke legal oder Straßenrennen illegal mit Polizei- und Unfallrisiko)
+- Nachrüsten: Scheinwerfer, Infotainment (Nachbau / gebraucht / neu) und Ambientebeleuchtung (einfach / erweitert / originalgetreu)
+- Hersteller-Portal: Neuwagen konfigurieren; ab 150.000 € Vermögen Hersteller-Kooperation mit Flotten (konfiguriert −10 bis −15 %, vorkonfiguriert −20 bis −30 %)
+- Tochterfirmen: YouShare (Carsharing, ab 250.000 €) und Flexi (Fahrdienst, ab 300.000 €) mit Prüfterminen alle 30 Tage; Leasing mit Bank-Kooperation (ab 400.000 €)
+- Zierleisten passen sich der Ausstattungslinie an: Kunststoff, Chrom oder Hochglanzschwarz
+
 ## v0.13.3 – 27.11.2026
 - Eigene Fotos für Sportversionen: Golf VII GTI, Golf VIII GTI, Golf VI R, Golf VII R (erscheinen automatisch bei GTI bzw. R)
 - Golf VII: GTI, GTI Performance, GTI TCR, R (300/310 PS) · Golf VIII: GTI (245/265 PS), GTI Clubsport, R (320/333 PS) · Golf VI: R (270 PS)
